@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KrishnaGita AI – Privacy Policy</title>
+    <title>Gita Sarthi AI – Privacy Policy</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -46,6 +46,13 @@
             margin: 36px 0 12px;
         }
 
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #e8d9b0;
+            margin: 20px 0 8px;
+        }
+
         p {
             font-size: 15px;
             line-height: 1.8;
@@ -75,6 +82,49 @@
             color: #e8d9b080;
         }
 
+        .highlight-box {
+            background: #1a1200;
+            border: 1px solid #c9943055;
+            border-radius: 12px;
+            padding: 20px 22px;
+            margin: 16px 0 24px;
+        }
+
+        .highlight-box p {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .row {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 14px;
+            align-items: flex-start;
+        }
+
+        .row-icon {
+            font-size: 18px;
+            flex-shrink: 0;
+            width: 28px;
+            padding-top: 2px;
+        }
+
+        .row-body strong {
+            display: block;
+            font-size: 14px;
+            color: #c99430;
+            margin-bottom: 3px;
+        }
+
+        .row-body span {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #e8d9b0aa;
+        }
+
         a { color: #c99430; }
 
         footer {
@@ -88,88 +138,166 @@
 <body>
 
 <header>
-    <h1>ॐ KrishnaGita AI</h1>
+    <h1>ॐ Gita Sarthi AI</h1>
     <p>Privacy Policy</p>
 </header>
 
 <div class="container">
 
-    <div class="effective">Effective date: March 16, 2026 &nbsp;·&nbsp; Last updated: March 16, 2026</div>
+    <div class="effective">Effective date: March 16, 2026 &nbsp;·&nbsp; Last updated: March 19, 2026</div>
 
-    <p>KrishnaGita AI ("we", "our", or "the app") is committed to protecting your privacy. This policy explains what information we collect, how we use it, and your rights regarding that information.</p>
+    <p>Gita Sarthi AI ("we", "our", or "the app") is committed to protecting your privacy. This policy explains what information we collect, how we use it, your rights regarding that information, and — importantly — exactly what data is shared with third-party AI services and how your consent is obtained.</p>
 
-    <h2>1. Information We Collect</h2>
+    <!-- ─── SECTION: AI FEATURES ─────────────────────────────── -->
 
-    <p><strong>Anonymous User ID</strong><br>
-    The app uses Firebase Anonymous Authentication. When you first open the app, a random anonymous user ID is automatically created. This ID is not linked to your name, email address, or any other personal information. It is used solely to store your token balance and bookmarks across sessions on the same device.</p>
+    <h2>1. AI Companion Feature &amp; Third-Party AI Processing</h2>
 
-    <p><strong>Conversation Data</strong><br>
-    Messages you send to Krishna and the responses you receive are processed through Firebase Cloud Functions and the Anthropic Claude API. Conversations you choose to save are stored in Firebase Firestore under your anonymous user ID. Conversations you do not save are not retained on our servers.</p>
+    <p>Gita Sarthi AI includes an "AI Companion" feature that allows you to ask questions and receive responses grounded in the Bhagavad Gita. This feature requires sending your messages to a third-party AI service. We are fully transparent about how this works.</p>
 
-    <p><strong>Purchase Information</strong><br>
-    When you make an In-App Purchase, Apple processes the transaction. We receive a transaction ID and product ID from Apple's StoreKit framework to credit your token balance. We do not receive or store your payment information, credit card details, or billing address.</p>
+    <div class="highlight-box">
 
-    <p><strong>Journal Entries</strong><br>
-    Journal entries you create are stored locally on your device. We do not upload or store journal content on our servers.</p>
+        <div class="row">
+            <div class="row-icon">💬</div>
+            <div class="row-body">
+                <strong>What data is sent</strong>
+                <span>When you use the AI Companion, your typed or spoken question, recent conversation messages (for context), and your chosen display name (if provided) are transmitted to our server and then to the AI service. No other personal data is included.</span>
+            </div>
+        </div>
 
-    <p><strong>Usage Data</strong><br>
-    We collect minimal usage data including token balance, total questions asked, and last active timestamp. This data is stored under your anonymous user ID and is used solely to operate the token system.</p>
+        <div class="row">
+            <div class="row-icon">🏢</div>
+            <div class="row-body">
+                <strong>Who receives your data</strong>
+                <span>Your messages are processed by <strong>Anthropic, Inc.</strong> (Claude AI), a US-based AI company, via our Firebase Cloud Functions backend. Anthropic's privacy policy governs their handling of your data and is available at <a href="https://www.anthropic.com/privacy">anthropic.com/privacy</a>. Anthropic provides the same or equivalent privacy protections as described in this policy.</span>
+            </div>
+        </div>
 
-    <h2>2. Information We Do Not Collect</h2>
+        <div class="row">
+            <div class="row-icon">✅</div>
+            <div class="row-body">
+                <strong>Your explicit consent is required</strong>
+                <span>Before you can use the AI Companion feature for the first time, the app presents a clear disclosure screen explaining what data is sent and who receives it, and asks for your explicit agreement. You cannot use the AI Companion without first providing this consent.</span>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="row-icon">🚫</div>
+            <div class="row-body">
+                <strong>What is NOT transmitted or stored</strong>
+                <span>We do not store your conversation messages on our servers beyond the time required to process a response. Conversations you do not explicitly save are never written to any database. No message content is linked to your real identity, sold to advertisers, or used to train AI models on your behalf.</span>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="row-icon">📴</div>
+            <div class="row-body">
+                <strong>Opting out</strong>
+                <span>The AI Companion is one feature among many. The full Bhagavad Gita reader (701 verses, Sanskrit audio), daily verse, journal, and wisdom library all function without using the AI Companion and without any data being sent to Anthropic.</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ─── SECTION: WHAT WE COLLECT ─────────────────────────── -->
+
+    <h2>2. Information We Collect</h2>
+
+    <h3>Anonymous User ID</h3>
+    <p>The app uses Firebase Anonymous Authentication. When you first open the app, a random anonymous user ID is automatically created. This ID is not linked to your name, email address, or any other personal information. It is used solely to store your token balance and bookmarks across sessions on the same device.</p>
+
+    <h3>Conversation Data</h3>
+    <p>Messages you send through the AI Companion and the responses you receive are processed through Firebase Cloud Functions and the Anthropic Claude API as described in Section 1. Conversations you explicitly choose to save are stored in Firebase Firestore under your anonymous user ID. Conversations you do not save are not retained on our servers.</p>
+
+    <h3>Purchase Information</h3>
+    <p>When you make an In-App Purchase, Apple processes the transaction. We receive a transaction ID and product ID from Apple's StoreKit framework to credit your token balance. We do not receive or store your payment information, credit card details, or billing address.</p>
+
+    <h3>Journal Entries</h3>
+    <p>Journal entries you create are stored locally on your device only. We do not upload or store journal content on our servers under any circumstances.</p>
+
+    <h3>Usage Data</h3>
+    <p>We collect minimal usage data including token balance, total questions asked, and last active timestamp. This data is stored under your anonymous user ID and is used solely to operate the token system.</p>
+
+    <!-- ─── SECTION: WHAT WE DON'T COLLECT ───────────────────── -->
+
+    <h2>3. Information We Do Not Collect</h2>
     <ul>
         <li>Your name, email address, or phone number</li>
-        <li>Your location</li>
-        <li>Your contacts or calendar</li>
+        <li>Your precise or approximate location</li>
+        <li>Your contacts, calendar, or photos</li>
         <li>Device identifiers (IDFA, IDFV) for advertising purposes</li>
-        <li>Browsing history or activity across other apps</li>
+        <li>Browsing history or activity across other apps or websites</li>
         <li>Biometric data of any kind</li>
+        <li>Health or fitness data</li>
     </ul>
 
-    <h2>3. How We Use Your Information</h2>
+    <!-- ─── SECTION: HOW WE USE DATA ─────────────────────────── -->
+
+    <h2>4. How We Use Your Information</h2>
     <ul>
-        <li>To maintain your token balance and process purchases</li>
-        <li>To deliver AI responses to your questions via the Anthropic Claude API</li>
-        <li>To save and retrieve bookmarks and saved conversations</li>
+        <li>To maintain your token balance and process in-app purchases</li>
+        <li>To deliver AI responses to your questions via the Anthropic Claude API (with your consent)</li>
+        <li>To save and retrieve bookmarks and conversations you choose to save</li>
         <li>To improve app stability and performance</li>
     </ul>
+    <p>We do not sell, rent, or share your data with advertisers or any third party other than those described in this policy.</p>
 
-    <h2>4. Third-Party Services</h2>
+    <!-- ─── SECTION: THIRD PARTIES ───────────────────────────── -->
 
-    <p><strong>Firebase (Google)</strong><br>
-    We use Firebase for anonymous authentication, data storage (Firestore), and Cloud Functions. Firebase is governed by Google's Privacy Policy at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+    <h2>5. Third-Party Services</h2>
 
-    <p><strong>Anthropic Claude API</strong><br>
-    Your messages are processed by Anthropic's Claude API to generate responses. Anthropic's privacy policy is available at <a href="https://www.anthropic.com/privacy">anthropic.com/privacy</a>.</p>
+    <h3>Anthropic, Inc. (Claude AI)</h3>
+    <p>The AI Companion feature sends your conversation messages to Anthropic's Claude API to generate responses. Anthropic is based in the United States. Their privacy policy is available at <a href="https://www.anthropic.com/privacy">anthropic.com/privacy</a>. Anthropic's data handling provides the same or equivalent protection as described in this policy. Your explicit in-app consent is obtained before any data is sent to Anthropic.</p>
 
-    <p><strong>IIT Kanpur Gita Supersite</strong><br>
-    Audio recitation streams from IIT Kanpur's publicly accessible Gita Supersite. We do not share any user data with this service.</p>
+    <h3>Firebase (Google)</h3>
+    <p>We use Firebase for anonymous authentication, data storage (Firestore), and Cloud Functions to proxy requests to the Anthropic API. Firebase is governed by Google's Privacy Policy at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 
-    <p><strong>Apple App Store</strong><br>
-    In-App Purchases are processed by Apple. Apple's privacy policy applies to all transactions.</p>
+    <h3>IIT Kanpur Gita Supersite</h3>
+    <p>Sanskrit verse audio streams from IIT Kanpur's publicly accessible Gita Supersite. We do not share any user data with this service; audio requests contain no user identifiers.</p>
 
-    <h2>5. Data Retention</h2>
-    <p>Your anonymous user ID and associated data (token balance, saved conversations, bookmarks) are retained as long as your account exists. If you delete the app and its data, your anonymous account is permanently removed. You may request deletion of your data at any time by contacting us.</p>
+    <h3>Apple App Store</h3>
+    <p>In-App Purchases are processed entirely by Apple. Apple's privacy policy applies to all transactions. We receive only a transaction ID and product ID.</p>
 
-    <h2>6. Children's Privacy</h2>
-    <p>KrishnaGita AI is rated 4+ and is suitable for all ages. We do not knowingly collect personal information from children. Since the app uses anonymous authentication, no personal information is required from any user regardless of age.</p>
+    <!-- ─── SECTION: RETENTION ───────────────────────────────── -->
 
-    <h2>7. Data Security</h2>
-    <p>All data is transmitted over encrypted HTTPS connections. Firebase Firestore data is secured with access rules that restrict each user to their own data only. We take reasonable measures to protect your information from unauthorized access.</p>
+    <h2>6. Data Retention</h2>
+    <p>Your anonymous user ID and associated data (token balance, saved conversations, bookmarks) are retained as long as your account exists. If you delete the app and its data, your anonymous account is permanently removed. You may request deletion of your data at any time by contacting us at the address below.</p>
 
-    <h2>8. Your Rights</h2>
-    <p>You have the right to request deletion of your data at any time. Since all data is stored anonymously, contacting us with your request is sufficient. We will delete all data associated with your anonymous account within 30 days.</p>
+    <!-- ─── SECTION: CHILDREN ────────────────────────────────── -->
 
-    <h2>9. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will post the updated policy on this page with a revised effective date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    <h2>7. Children's Privacy</h2>
+    <p>Gita Sarthi AI is rated 4+ and is suitable for all ages. We do not knowingly collect personal information from children. Because the app uses fully anonymous authentication, no personal information is required from any user regardless of age. The AI Companion requires explicit consent before first use; if the device is used by a child, a parent or guardian should review and provide consent.</p>
 
-    <h2>10. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy or wish to request data deletion, please contact us at:<br>
-    <a href="mailto:support@krishnagita.ai">support@krishnagita.ai</a></p>
+    <!-- ─── SECTION: SECURITY ─────────────────────────────────── -->
+
+    <h2>8. Data Security</h2>
+    <p>All data is transmitted over encrypted HTTPS connections. Firebase Firestore data is secured with access rules that restrict each user to their own data only. Our Cloud Functions that proxy AI requests run in a secure server environment and do not log message content. We take commercially reasonable measures to protect your information from unauthorized access.</p>
+
+    <!-- ─── SECTION: RIGHTS ───────────────────────────────────── -->
+
+    <h2>9. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+        <li>Request a copy of the data associated with your anonymous account</li>
+        <li>Request deletion of all data associated with your anonymous account</li>
+        <li>Withdraw consent for AI processing at any time by stopping use of the AI Companion feature</li>
+    </ul>
+    <p>To exercise these rights, contact us using the details in Section 11. We will respond within 30 days.</p>
+
+    <!-- ─── SECTION: CHANGES ──────────────────────────────────── -->
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will post the updated policy on this page with a revised effective date. If changes materially affect how we handle your data (especially AI data processing), we will also notify you within the app. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+    <!-- ─── SECTION: CONTACT ──────────────────────────────────── -->
+
+    <h2>11. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, would like to request data deletion, or have concerns about how your data is processed, please contact us at:<br>
+    <a href="mailto:msath@yahoo.com">msath@yahoo.com</a></p>
 
 </div>
 
 <footer>
-    © 2026 KrishnaGita AI · All rights reserved
+    © 2026 Gita Sarthi AI · All rights reserved
 </footer>
 
 </body>
